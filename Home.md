@@ -10,14 +10,14 @@ Completions return `RouterResponse`, with canonical output, token usage, native 
 
 | Page | Covers |
 | --- | --- |
-| [Getting Started](./Getting-Started.md) | Local setup and a first completion |
-| [Configuration](./Configuration.md) | Credentials, environment settings, and named accounts |
-| [Providers](./Providers.md) | Built-in adapters and custom provider integration |
-| [Dialects](./Dialects.md) | Canonical input, native input, and response conversion |
-| [Model Discovery](./Model-Discovery.md) | Querying consistent provider model catalogs |
-| [Costs](./Costs.md) | Optional prices, currencies, and minor units |
-| [API Reference](./API-Reference.md) | Public methods, types, timing, and errors |
-| [Maintaining the Wiki](./Maintaining-the-Wiki.md) | Editing and publishing these pages |
+| [Getting Started](https://github.com/productivehub/router/wiki/Getting-Started) | Local setup and a first completion |
+| [Configuration](https://github.com/productivehub/router/wiki/Configuration) | Credentials, environment settings, and named accounts |
+| [Providers](https://github.com/productivehub/router/wiki/Providers) | Built-in adapters and custom provider integration |
+| [Dialects](https://github.com/productivehub/router/wiki/Dialects) | Canonical input, native input, and response conversion |
+| [Model Discovery](https://github.com/productivehub/router/wiki/Model-Discovery) | Querying consistent provider model catalogs |
+| [Costs](https://github.com/productivehub/router/wiki/Costs) | Optional prices, currencies, and minor units |
+| [API Reference](https://github.com/productivehub/router/wiki/API-Reference) | Public methods, types, timing, and errors |
+| [Maintaining the Wiki](https://github.com/productivehub/router/wiki/Maintaining-the-Wiki) | Editing and publishing these pages |
 
 The current implementation supports non-streaming chat. Supported features depend on the selected provider; unsupported conversions fail explicitly. Streaming, embeddings, automatic retries and fallbacks, response caching, and charge calculation are not implemented.
 
