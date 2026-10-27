@@ -1,5 +1,7 @@
 # AI Bridge
 
+> **Moved.** AI Bridge now lives in [productivehub/ai-gateway](https://github.com/productivehub/ai-gateway) as [`packages/bridge`](https://github.com/productivehub/ai-gateway/tree/main/packages/bridge). These wiki pages are frozen; the current documentation is [packages/bridge/docs/wiki](https://github.com/productivehub/ai-gateway/blob/main/packages/bridge/docs/wiki/Home.md).
+
 `@productivehub/ai-bridge` is an in-process TypeScript library for calling AI providers through a shared, provider-neutral contract. It is a [productiveHub](https://github.com/productivehub) project created and maintained by [Segev Shmueli](https://github.com/segevsh) (`@segevsh`), licensed under [MIT](https://github.com/productivehub/ai-bridge/blob/main/LICENSE).
 
 Providers translate between their API and the bridge baseline. Dialects translate between the baseline and a caller's desired format. A provider is registered once, independently of the response dialects you use.
